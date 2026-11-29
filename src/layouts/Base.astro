@@ -1,0 +1,74 @@
+---
+import '../styles/global.css';
+import Scene from '../components/Scene.astro';
+import site from '../data/site.json';
+
+interface Props {
+  title: string;
+  description: string;
+  heading: string;
+  lede: string;
+  crumb?: { href: string; label: string };
+  jsonld?: object | object[];
+}
+const { title, description, heading, lede, crumb, jsonld } = Astro.props;
+const canonical = new URL(Astro.url.pathname, site.url).href;
+const path = Astro.url.pathname;
+const inGuide = path.startsWith('/fort-jackson/');
+const nav = [
+  ['/fort-jackson/', 'The plan'],
+  ['/fort-jackson/before-you-go/', 'Before you go'],
+  ['/fort-jackson/where-to-stay/', 'Where to stay'],
+  ['/fort-jackson/where-to-eat/', 'Where to eat'],
+  ['/fort-jackson/what-youll-need/', "What you'll need"],
+  ['/about/', 'Why this guide'],
+];
+const updated = new Date(site.lastUpdated + 'T12:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+const ld = jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : [];
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={canonical}>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="sitemap" href="/sitemap-index.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content={site.name}>
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={canonical}>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<script is:inline>document.documentElement.classList.add('js')</script>
+{ld.map(o => <script type="application/ld+json" set:html={JSON.stringify(o)} />)}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hero">
+<Scene />
+<div class="band"><div class="wrap">
+{crumb && <a class="crumb" href={crumb.href}>{crumb.label}</a>}
+<h1>{heading}</h1>
+<p>{lede}</p>
+</div></div>
+</header>
+{(inGuide || path === '/about/') && (
+<nav class="site" aria-label="Fort Jackson guide"><div class="wrap">
+{nav.map(([href, label]) => <a href={href} aria-current={path === href ? 'page' : undefined}>{label}</a>)}
+</div></nav>
+)}
+<main id="main">
+<slot />
+</main>
+<footer class="band"><div class="wrap">
+<strong><a href="/">{site.name}</a> · <a href="/fort-jackson/">Fort Jackson graduation guide</a></strong>
+<span>Independent and local. Not affiliated with the U.S. Army or Fort Jackson. Rules, hours and prices change: confirm with your soldier's unit and each business. Official information: <a href={site.officialGraduationPage}>Fort Jackson graduation page</a>.</span>
+<span>Last updated {updated}. Spot something wrong? <a href={`mailto:${site.reportEmail}?subject=Correction: ${encodeURIComponent(title)}`}>Tell us</a> and we'll fix it.</span>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,23 @@
+---
+// Filter chips for a card grid. Without JavaScript every card stays visible.
+interface Props { id: string; label: string; options: [string, string][] }
+const { id, label, options } = Astro.props;
+---
+<div class="chips" role="group" aria-label={label} data-filter={id}>
+  {options.map(([k, l], i) => <button type="button" data-f={k} aria-pressed={i === 0 ? 'true' : 'false'}>{l}</button>)}
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-filter]').forEach(group => {
+    const grid = document.getElementById(group.dataset.filter!);
+    if (!grid) return;
+    group.addEventListener('click', e => {
+      const b = (e.target as HTMLElement).closest('button');
+      if (!b) return;
+      const f = b.dataset.f!;
+      group.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+      grid.querySelectorAll<HTMLElement>('.card').forEach(c => {
+        c.hidden = !(f === 'all' || (c.dataset.tags || '').split(' ').includes(f));
+      });
+    });
+  });
+</script>

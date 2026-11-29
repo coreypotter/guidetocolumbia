@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import needs from '../../data/needs.json';
+
+const title = 'What You’ll Need for Fort Jackson Graduation: Gear, Gifts, Pets | Guide to Columbia';
+const description = 'Army gear and battalion shirts, gifts, pet boarding, shipping things home, and tips for grandparents at Fort Jackson Family Day and graduation.';
+---
+<Base title={title} description={description} heading="What you'll need" lede="Shirts for Family Day, a sitter for the dog, a way to get your soldier's things home. The practical stuff." crumb={{ href: '/fort-jackson/', label: 'Fort Jackson graduation guide' }}>
+<section class="band"><div class="wrap">
+{needs.map(g => (
+<section class="group" id={g.id}>
+<h2>{g.title}</h2>
+<p>{g.intro}</p>
+<div class="cards">
+{g.items.map(i => (
+<article class="card"><span class="k">{i.where}</span><h3>{i.name}</h3><p>{i.text}</p></article>
+))}
+</div>
+</section>
+))}
+<p class="meta">Businesses move and change hours. Call ahead, especially during graduation week.</p>
+</div></section>
+</Base>

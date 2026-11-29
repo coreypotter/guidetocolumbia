@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import Filter from '../../components/Filter.astro';
+import stays from '../../data/stays.json';
+import site from '../../data/site.json';
+
+const cats: [string, string][] = [['all', 'All'], ['exp', 'The Columbia experience'], ['aff', 'Affordable and close'], ['big', 'Big families'], ['post', 'On post']];
+const lab = Object.fromEntries(cats);
+const title = 'Where to Stay for Fort Jackson Graduation | Guide to Columbia';
+const description = 'Hotels for Fort Jackson Family Day and graduation, picked by a Columbia local: downtown stays, affordable options close to the gates, and room for big families.';
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Where to stay for Fort Jackson graduation',
+  itemListElement: stays.filter(s => s.tags[0] !== 'post').map((s, i) => ({
+    '@type': 'ListItem', position: i + 1,
+    item: { '@type': 'LodgingBusiness', name: s.name, address: { '@type': 'PostalAddress', streetAddress: s.address, addressLocality: 'Columbia', addressRegion: 'SC' } },
+  })),
+};
+---
+<Base title={title} description={description} heading="Where to stay" lede="Pick the tier that fits your family. Wherever you stay, book a refundable rate." crumb={{ href: '/fort-jackson/', label: 'Fort Jackson graduation guide' }} jsonld={jsonld}>
+<section class="band"><div class="wrap">
+<div class="lede"><div><h2>Hotels a local would pick</h2><p>Your trainee usually confirms graduation only 10 to 12 days out, so a refundable rate matters more than a cheap one. Book about six weeks ahead and ask hotels directly about military rates.</p></div>
+<div class="rules"><h3>A local's warning</h3><p>"Fort Jackson" or "Main Gate" in a hotel's name doesn't mean it's good, or on post. Some of the worst-reviewed hotels in town sit next door to the best ones. Read recent reviews before you book.</p></div></div>
+<Filter id="staycards" label="Filter places to stay" options={cats} />
+<div class="cards" id="staycards">
+{stays.map(s => (
+<article class="card" data-tags={s.tags.join(' ')}>
+<span class="k">{s.tags.map(t => lab[t]).join(' · ')}</span>
+<h3>{s.name}</h3>
+<span class="addr">{s.address}{s.area !== 'On post' && `, ${s.area}`}</span>
+<p>{s.note}</p>
+</article>
+))}
+</div>
+<p class="meta">Prices and reviews change. We don't take payment for these picks. Last checked {site.lastUpdated}.</p>
+</div></section>
+</Base>

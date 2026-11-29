@@ -1,0 +1,260 @@
+[
+  {
+    "name": "Little Pigs Barbecue",
+    "address": "4927 Alpine Rd, off Percival Rd",
+    "area": "Percival Rd",
+    "hours": "Wed 11 AM to 2 PM, Thu 11 AM to 8:30 PM, closed Mon and Tue",
+    "tags": [
+      "local",
+      "lunch"
+    ],
+    "note": "A Columbia buffet since the 1960s, a few minutes from the north side of post. Three styles of sauce, hash and rice, and seats for 160, so nobody waits for the big family table. The Thursday celebration lunch.",
+    "story": "Full disclosure: the owner, Champ, was my dad's friend, and my family has celebrated here for decades. It's on this list because it's where we'd take you.",
+    "verified": false
+  },
+  {
+    "name": "Village Idiot Pizza",
+    "address": "2009 Devine St",
+    "area": "Devine St",
+    "hours": "Tue to Fri from 4 PM, closed Mon",
+    "tags": [
+      "local",
+      "dinner"
+    ],
+    "note": "The local's pick. Tuesday or Wednesday dinner.",
+    "story": "",
+    "verified": false
+  },
+  {
+    "name": "Eggs Up Grill",
+    "address": "4711 Forest Dr, Trenholm Plaza",
+    "area": "Forest Dr",
+    "hours": "Daily 6 AM to 2 PM",
+    "tags": [
+      "bfast"
+    ],
+    "note": "Earliest breakfast near the gate.",
+    "verified": false
+  },
+  {
+    "name": "The Original Pancake House",
+    "address": "4840 Forest Dr, Trenholm Plaza",
+    "area": "Forest Dr",
+    "hours": "Weekdays 6:30 AM to 2:30 PM",
+    "tags": [
+      "bfast"
+    ],
+    "note": "A Forest Drive classic. Expect waits on weekends, not weekdays.",
+    "verified": false
+  },
+  {
+    "name": "Lazy Daisy Coffee Co.",
+    "address": "4615 Forest Dr, Trenholm Plaza",
+    "area": "Forest Dr",
+    "hours": "Weekdays 7 AM to 4 PM",
+    "tags": [
+      "bfast"
+    ],
+    "note": "Good coffee and a calm room to wait out the time between ceremony and pickup.",
+    "verified": false
+  },
+  {
+    "name": "Metro Diner",
+    "address": "106 Percival Rd",
+    "area": "Percival Rd",
+    "hours": "Daily 7 AM to 8 PM",
+    "tags": [
+      "bfast",
+      "lunch"
+    ],
+    "note": "Breakfast all day, big comfort-food portions and room for a group.",
+    "verified": false
+  },
+  {
+    "name": "Tupelo Honey",
+    "address": "2138 Pickens St",
+    "area": "Downtown",
+    "hours": "Weekdays 8 AM to 9 PM",
+    "tags": [
+      "bfast"
+    ],
+    "note": "Southern breakfast if you're staying downtown and have a Tuesday or late morning to fill.",
+    "verified": false
+  },
+  {
+    "name": "No Name Deli",
+    "address": "4712 Forest Dr",
+    "area": "Forest Dr",
+    "hours": "Daily 11 AM to 3 PM",
+    "tags": [
+      "picnic"
+    ],
+    "note": "Sandwiches to bring on post. Order online.",
+    "verified": false
+  },
+  {
+    "name": "Surcheros",
+    "address": "4609 Forest Dr",
+    "area": "Forest Dr",
+    "hours": "Weekdays 10:30 AM to 9 PM",
+    "tags": [
+      "picnic"
+    ],
+    "note": "Fast Tex-Mex bowls, the earliest picnic pickup nearby.",
+    "verified": false
+  },
+  {
+    "name": "Crazy Wings",
+    "address": "4400 Fort Jackson Blvd",
+    "area": "Fort Jackson Blvd",
+    "hours": "Daily 11 AM to 10 PM",
+    "tags": [
+      "picnic"
+    ],
+    "note": "Fresh wings and scratch-made ranch, easy to carry back on post.",
+    "verified": false
+  },
+  {
+    "name": "La Isla Bonita",
+    "address": "1701 Percival Rd",
+    "area": "Percival Rd",
+    "hours": "Weekdays 10:30 AM to 7 PM",
+    "tags": [
+      "picnic"
+    ],
+    "note": "Puerto Rican plates to go on the Gate 4 side. Graduation families order carryout here.",
+    "verified": false
+  },
+  {
+    "name": "Seafood and More",
+    "address": "8006 Garners Ferry Rd",
+    "area": "Garners Ferry Rd",
+    "hours": "Daily 11 AM to 8 PM",
+    "tags": [
+      "picnic"
+    ],
+    "note": "Counter service, mostly to go. Big shrimp and fish plates near the Garners Ferry hotels.",
+    "verified": false
+  },
+  {
+    "name": "Tacos Nayarit",
+    "address": "1531 Percival Rd",
+    "area": "Percival Rd",
+    "hours": "Thu 11 AM to 9 PM",
+    "tags": [
+      "lunch"
+    ],
+    "note": "A true local favorite right outside Gate 4. Generous portions, indoor and outdoor seating.",
+    "verified": false
+  },
+  {
+    "name": "Home Team BBQ",
+    "address": "700 Harden St, Five Points",
+    "area": "Five Points",
+    "hours": "Daily from 11 AM",
+    "tags": [
+      "lunch"
+    ],
+    "note": "Great for big families and combo platters.",
+    "verified": false
+  },
+  {
+    "name": "Tazza Kitchen",
+    "address": "4840 Forest Dr, Trenholm Plaza",
+    "area": "Forest Dr",
+    "hours": "Lunch 11:30 to 2:30, dinner from 5",
+    "tags": [
+      "dinner"
+    ],
+    "note": "Calm and close. Reserve ahead.",
+    "verified": false
+  },
+  {
+    "name": "Jimador Real",
+    "address": "4711 Forest Dr, Trenholm Plaza",
+    "area": "Forest Dr",
+    "hours": "Daily from 11 AM",
+    "tags": [
+      "dinner"
+    ],
+    "note": "Lively Mexican, good for a family table.",
+    "verified": false
+  },
+  {
+    "name": "Bonefish Grill",
+    "address": "4708 Forest Dr, Trenholm Plaza",
+    "area": "Forest Dr",
+    "hours": "Daily 11 AM to 10 PM",
+    "tags": [
+      "dinner"
+    ],
+    "note": "Reliable sit-down seafood that handles groups well.",
+    "verified": false
+  },
+  {
+    "name": "The Juicy Crab",
+    "address": "5590 Forest Dr",
+    "area": "Forest Dr",
+    "hours": "Daily noon to 10 PM",
+    "tags": [
+      "dinner"
+    ],
+    "note": "Seafood boils near Gate 2. A popular graduation celebration spot.",
+    "verified": false
+  },
+  {
+    "name": "Midwood Smokehouse",
+    "address": "702 Cross Hill Rd",
+    "area": "Forest Acres",
+    "hours": "Daily from 11 AM",
+    "tags": [
+      "dinner"
+    ],
+    "note": "Carolina barbecue for the goodbye dinner.",
+    "verified": false
+  },
+  {
+    "name": "Il Giorgione",
+    "address": "2406 Devine St",
+    "area": "Devine St",
+    "hours": "Tue to Fri, dinner from 5",
+    "tags": [
+      "dinner"
+    ],
+    "note": "Cozy Italian for a nicer evening without your soldier.",
+    "verified": false
+  },
+  {
+    "name": "Mr. Friendly's New Southern Cafe",
+    "address": "2001 Greene St",
+    "area": "Five Points",
+    "hours": "Lunch 11:30 to 2, dinner from 5",
+    "tags": [
+      "dinner"
+    ],
+    "note": "Elevated Southern cooking. A nicer meal for the family without the soldier.",
+    "verified": false
+  },
+  {
+    "name": "Handel's Homemade Ice Cream",
+    "address": "4701 Forest Dr, Trenholm Plaza",
+    "area": "Forest Dr",
+    "hours": "Daily noon to 9 PM",
+    "tags": [
+      "treat"
+    ],
+    "note": "The easy Family Day treat a few doors from everything else.",
+    "verified": false
+  },
+  {
+    "name": "The Baked Bear",
+    "address": "631 Harden St, Five Points",
+    "area": "Five Points",
+    "hours": "Daily noon to 10 PM",
+    "tags": [
+      "treat"
+    ],
+    "note": "Ice cream sandwiches after a Five Points dinner.",
+    "verified": false
+  }
+]

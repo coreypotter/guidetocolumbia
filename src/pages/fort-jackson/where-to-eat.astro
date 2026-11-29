@@ -1,0 +1,40 @@
+---
+import Base from '../../layouts/Base.astro';
+import Filter from '../../components/Filter.astro';
+import eats from '../../data/eats.json';
+import site from '../../data/site.json';
+
+const cats: [string, string][] = [['all', 'All'], ['local', 'Local picks'], ['bfast', 'Breakfast and coffee'], ['picnic', 'Family Day picnic'], ['lunch', 'Thursday lunch'], ['dinner', 'Dinner'], ['treat', 'Something sweet']];
+const lab = Object.fromEntries(cats);
+const title = 'Where to Eat for Fort Jackson Graduation | Guide to Columbia';
+const description = 'Where to eat during Fort Jackson Family Day and graduation: early breakfasts near the gates, picnic food to bring on post, and the big Thursday meal, from a Columbia local.';
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Where to eat for Fort Jackson graduation',
+  itemListElement: eats.map((s, i) => ({
+    '@type': 'ListItem', position: i + 1,
+    item: { '@type': 'Restaurant', name: s.name, address: { '@type': 'PostalAddress', streetAddress: s.address, addressLocality: 'Columbia', addressRegion: 'SC' } },
+  })),
+};
+---
+<Base title={title} description={description} heading="Where to eat" lede="Breakfast before the gates open, a picnic on post, and one big meal your soldier will remember." crumb={{ href: '/fort-jackson/', label: 'Fort Jackson graduation guide' }} jsonld={jsonld}>
+<section class="band"><div class="wrap">
+<div class="lede"><div><h2>Eat close, eat well</h2><p>Trenholm Plaza on Forest Drive is your home base: breakfast, picnic food and dinner within a few blocks, minutes from Gate 2. Percival Road covers the Gate 4 side. Filter by the moment you're planning for.</p></div>
+<div class="rules"><h3>Check the hours</h3><p>Hours here were checked recently but change. Several spots close between lunch and dinner or open only in the evening. Ask your soldier what they're craving first.</p></div></div>
+<Filter id="eatcards" label="Filter places to eat" options={cats} />
+<div class="cards" id="eatcards">
+{eats.map(s => (
+<article class="card" data-tags={s.tags.join(' ')}>
+<span class="k">{s.tags.map(t => lab[t]).join(' · ')}</span>
+<h3>{s.name}</h3>
+<span class="addr">{s.address}</span>
+<span class="hrs">{s.hours}</span>
+<p>{s.note}</p>
+{s.story && <p class="story">{s.story}</p>}
+</article>
+))}
+</div>
+<p class="meta">We don't take payment for these picks. Last checked {site.lastUpdated}.</p>
+</div></section>
+</Base>

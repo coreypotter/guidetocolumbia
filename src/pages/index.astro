@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+
+const title = 'Guide to Columbia, SC: A Local’s Guide for Fort Jackson Families';
+const description = 'An independent local guide to Columbia, South Carolina, starting with everything families need for Fort Jackson Family Day and Basic Training graduation.';
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.url },
+  { '@context': 'https://schema.org', '@type': 'Organization', name: site.name, url: site.url, founder: { '@type': 'Person', name: 'Corey Potter' } },
+];
+---
+<Base title={title} description={description} heading="Guide to Columbia" lede="A local's guide to Columbia, South Carolina. We're starting with the families who come here every week to watch their soldier graduate." jsonld={jsonld}>
+<section class="band"><div class="wrap">
+<div class="lede"><div><h2>Coming for a Fort Jackson graduation?</h2>
+<p>About half of all new Army soldiers train at Fort Jackson, and thousands of families come to Columbia every week for Family Day and graduation. Most have never been here. This guide gives you one plan that works around the Army's rules, plus where to stay and eat, from someone who grew up next to the post.</p>
+<p><a href="/fort-jackson/"><strong>Start with the plan →</strong></a></p></div>
+<div class="rules"><h3>Do this first</h3><p>Every visitor 18 and older needs a visitor pass. Apply at <a href={site.visitorPassSite}>pass.aie.army.mil</a> and choose "Visitor Pass."</p></div></div>
+<div class="tiles">
+<a class="tile" href="/fort-jackson/"><h3>The plan</h3><p>Tuesday to Thursday, hour by hour.</p></a>
+<a class="tile" href="/fort-jackson/before-you-go/"><h3>Before you go</h3><p>Passes, bookings and the checklist.</p></a>
+<a class="tile" href="/fort-jackson/where-to-stay/"><h3>Where to stay</h3><p>Hotels a local would pick.</p></a>
+<a class="tile" href="/fort-jackson/where-to-eat/"><h3>Where to eat</h3><p>From 6 AM breakfast to the goodbye dinner.</p></a>
+</div>
+</div></section>
+</Base>

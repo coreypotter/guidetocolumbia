@@ -1,0 +1,13 @@
+[
+  { "name": "Hotel Trundle", "address": "1224 Taylor St", "area": "Downtown", "tags": ["exp"], "note": "Local boutique with standout service. The Columbia experience.", "verified": false },
+  { "name": "The Lantern Hotel", "address": "1001 Senate St", "area": "Downtown", "tags": ["exp"], "note": "Renovated firehouse with a restaurant, walkable to everything.", "verified": false },
+  { "name": "Cambria Hotel, the Vista", "address": "1000 Lady St", "area": "Downtown", "tags": ["exp"], "note": "Modern, spacious and consistently clean. Good for families.", "verified": false },
+  { "name": "Hampton Inn Downtown Historic District", "address": "822 Gervais St", "area": "Downtown", "tags": ["exp"], "note": "Dependable, free breakfast, short drive to the river.", "verified": false },
+  { "name": "Home2 Suites by Hilton", "address": "7340 Garners Ferry Rd", "area": "Garners Ferry Rd", "tags": ["aff", "big"], "note": "The best-reviewed affordable option near post. Kitchen suites let you cook a meal, save money and spread out.", "verified": false },
+  { "name": "SpringHill Suites by Marriott", "address": "170 E Exchange Blvd", "area": "Garners Ferry Rd", "tags": ["aff"], "note": "Graduation families report good stays and flexible checkout.", "verified": false },
+  { "name": "Holiday Inn Express & Suites", "address": "7329 Garners Ferry Rd", "area": "Garners Ferry Rd", "tags": ["aff"], "note": "Solid chain pick, breakfast from 6:30.", "verified": false },
+  { "name": "Holiday Inn Express, Clemson Rd", "address": "1011 Clemson Frontage Rd", "area": "Northeast, Gate 4 side", "tags": ["aff"], "note": "A good pick if you're using Gate 4.", "verified": false },
+  { "name": "Forest Acres rental home", "address": "Forest Acres, near Forest Dr", "area": "Forest Dr", "tags": ["big"], "note": "Room for the whole extended family, close to Trenholm Plaza.", "verified": false },
+  { "name": "Hangar Lofts", "address": "724 S Edisto Ave", "area": "Rosewood", "tags": ["big"], "note": "Unique, locally owned loft stays at a lower price than downtown boutiques.", "verified": false },
+  { "name": "IHG Army Hotels on post", "address": "Book only at ihg.com/armyhotels", "area": "On post", "tags": ["post"], "note": "Closest possible, but active-duty soldiers get priority and can bump reservations.", "verified": false }
+]

@@ -1,0 +1,14 @@
+---
+import notices from '../data/notices.json';
+interface Props { page: string }
+const { page } = Astro.props;
+// Notices are filtered at build time. Rebuild (or redeploy) after showUntil passes.
+const today = new Date().toISOString().slice(0, 10);
+const active = notices.filter(n => n.pages.includes(page) && n.showFrom <= today && today <= n.showUntil);
+---
+{active.map(n => (
+  <aside class="notice" role="note">
+    <h3>{n.title}</h3>
+    <p>{n.body}</p>
+  </aside>
+))}

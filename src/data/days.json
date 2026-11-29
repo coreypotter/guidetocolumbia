@@ -1,0 +1,39 @@
+[
+  {
+    "id": "tue",
+    "name": "Tuesday",
+    "sub": "Arrive",
+    "note": "Get in, rest, and keep it easy. You can't see your soldier until Family Day.",
+    "stops": [
+      { "time": "Afternoon", "name": "Land and pick up the rental car", "where": "Columbia (CAE) or Charlotte (CLT)", "text": "Rideshare drivers must be approved to enter post, so plan on driving yourself. Bring the rental agreement and insurance to the gate." },
+      { "time": "4:00 PM", "name": "Check in", "where": "See Where to stay", "link": "/fort-jackson/where-to-stay/", "text": "Downtown for the Columbia experience, Garners Ferry Road for affordable and close." },
+      { "time": "6:30 PM", "name": "Tazza Kitchen", "where": "Trenholm Plaza, 4840 Forest Dr", "text": "Calm dinner minutes from Gate 2. Reserve ahead.", "local": "Want a true local pick instead? Village Idiot Pizza on Devine St opens at 4." }
+    ]
+  },
+  {
+    "id": "wed",
+    "name": "Wednesday",
+    "sub": "Family Day",
+    "note": "Early start, a short ceremony, then the afternoon together on post.",
+    "stops": [
+      { "time": "6:00 AM", "name": "Eggs Up Grill", "where": "Trenholm Plaza, 4711 Forest Dr", "text": "Opens at 6, early enough to eat before parking opens." },
+      { "time": "7:00 AM", "name": "Head to post", "where": "Gate 2 (Forest Dr) or Gate 4 (Boyden Arbor Rd)", "text": "Follow the blue lines painted on the road to Hilton Field, not your GPS. Expect bag checks and a metal detector.", "tag": "Bring your physical ID" },
+      { "time": "9:00 AM", "name": "Family Day ceremony", "where": "Hilton Field", "text": "About 20 to 30 minutes. Then you find your soldier on the field. Know their company.", "tag": "No signs, balloons or noisemakers" },
+      { "time": "11:00 AM", "name": "Pick up picnic food", "where": "No Name Deli, 4712 Forest Dr", "text": "Step off post, grab sandwiches, and bring them back. Grills are allowed and picnics on post are the move.", "tag": "Soldier stays on post" },
+      { "time": "6:30 PM", "name": "Jimador Real", "where": "Trenholm Plaza, 4711 Forest Dr", "text": "Family dinner after your soldier reports back. Rest up for tomorrow." }
+    ]
+  },
+  {
+    "id": "thu",
+    "name": "Thursday",
+    "sub": "Graduation",
+    "note": "The ceremony, then a few hours that are all yours. One big meal, one easy outing, one goodbye.",
+    "stops": [
+      { "time": "6:30 AM", "name": "The Original Pancake House", "where": "Trenholm Plaza, 4840 Forest Dr", "text": "Opens 6:30 on weekdays. Fill up, then head to Hilton Field early." },
+      { "time": "9:00 AM", "name": "Graduation ceremony", "where": "Hilton Field", "text": "About 50 minutes, outdoors. Usually 9 AM in spring and summer, 10 AM in fall and winter. Dress for the weather." },
+      { "time": "11:00 AM", "name": "Little Pigs Barbecue", "where": "4927 Alpine Rd, off Percival Rd", "text": "The celebration lunch: a Columbia barbecue buffet since the 1960s, with seats for 160 so the whole family sits together. Metro Diner on Percival Rd is the backup.", "tag": "In uniform, within 25 miles" },
+      { "time": "1:30 PM", "name": "Saluda Riverwalk and the Gervais Street Bridge", "where": "River district", "text": "Walk the rapids, then take the uniform photo on the bridge with Gist Park below. The State Museum is on Gervais if you want an indoor stop.", "local": "Skip the zoo. The river is the better afternoon." },
+      { "time": "5:00 PM", "name": "Midwood Smokehouse", "where": "702 Cross Hill Rd", "text": "Goodbye dinner. Leave a buffer before report time. Many soldiers ship to AIT the next day.", "tag": "Confirm report time" }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "gear",
+    "title": "Army gear and keepsakes",
+    "intro": "Families want something to wear on Family Day and something to keep afterward.",
+    "items": [
+      { "name": "Fort Jackson PX", "where": "On post", "text": "The main exchange. Expect crowds on Wednesday and Thursday of graduation week, so go early." },
+      { "name": "Recon Wear", "where": "Inside the PX", "text": "Custom battalion shirts with your soldier's name. Order ahead if you want them for Family Day." },
+      { "name": "Military Clothing Sales", "where": "On post", "text": "Official patches, unit gear and uniform items." },
+      { "name": "U.S. Patriot", "where": "Forest Dr", "text": "The longtime off-post Army store across from Walmart. It has moved and downsized, so call before you go." }
+    ]
+  },
+  {
+    "id": "gifts",
+    "title": "Gifts and photos",
+    "intro": "Most families want to bring something. Keep it simple.",
+    "items": [
+      { "name": "Give gifts off post", "where": "Thursday", "text": "Your soldier has nowhere to keep things during training. Save gifts for graduation day, or ship them home." },
+      { "name": "Ceremony videos", "where": "Hilton Field", "text": "Fort Jackson's MWR sells Family Day and graduation videos on both days." },
+      { "name": "The bridge photo", "where": "Gervais Street Bridge", "text": "The best free keepsake in town: your soldier in uniform with the river behind them." }
+    ]
+  },
+  {
+    "id": "pets",
+    "title": "Pets",
+    "intro": "Pets aren't allowed at Hilton Field and can't be left in cars, so line up care before you arrive.",
+    "items": [
+      { "name": "Wescott Acres", "where": "Columbia", "text": "Boarding recommended by graduation families. Book ahead for graduation week." },
+      { "name": "Patriot's Pet Care", "where": "Percival Rd", "text": "Weekday care on the Gate 4 side." }
+    ]
+  },
+  {
+    "id": "shipping",
+    "title": "Shipping things home",
+    "intro": "Your soldier may hand you civilian clothes, bags or gear to take home.",
+    "items": [
+      { "name": "The UPS Store", "where": "4711 Forest Dr, Trenholm Plaza", "text": "Ship boxes home instead of fighting airline bag fees." }
+    ]
+  },
+  {
+    "id": "access",
+    "title": "Grandparents and accessibility",
+    "intro": "Many families bring grandparents. Plan for the walking and the weather.",
+    "items": [
+      { "name": "Accessible seating", "where": "Hilton Field", "text": "There's accessible seating at the front and ramps. Bring your home-state placard for parking." },
+      { "name": "Plan rest breaks", "where": "Your hotel", "text": "Days start before 7 AM. A midday rest at the hotel keeps everyone going for dinner." },
+      { "name": "Bring seat cushions and layers", "where": "Both ceremonies", "text": "Bleachers are hard and the ceremonies are outdoors." }
+    ]
+  }
+]

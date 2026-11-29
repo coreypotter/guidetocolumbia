@@ -1,0 +1,6 @@
+# Cloudflare Pages redirects. One rule per line: /old-path /new-path 301
+# Add old WordPress URLs that still get traffic or backlinks here.
+/fort-jackson /fort-jackson/ 301
+/wp-admin/* / 302
+/wp-login.php / 302
+/feed/ / 301

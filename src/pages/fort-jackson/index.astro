@@ -1,0 +1,79 @@
+---
+import Base from '../../layouts/Base.astro';
+import Notices from '../../components/Notices.astro';
+import days from '../../data/days.json';
+import site from '../../data/site.json';
+
+const title = 'Fort Jackson Graduation Week: A Local’s Plan for Families | Guide to Columbia';
+const description = 'A day-by-day plan for Fort Jackson Family Day and Basic Training graduation in Columbia, SC: the rules, where to eat, and how to spend the hours you get with your soldier.';
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: 'Fort Jackson graduation week plan',
+    description,
+    url: `${site.url}/fort-jackson/`,
+    dateModified: site.lastUpdated,
+    isPartOf: { '@type': 'WebSite', name: site.name, url: site.url },
+    about: { '@type': 'Place', name: 'Fort Jackson', address: { '@type': 'PostalAddress', addressLocality: 'Columbia', addressRegion: 'SC', addressCountry: 'US' } },
+  },
+];
+---
+<Base title={title} description={description} heading="Fort Jackson graduation week" lede="A local's plan for Family Day and Graduation in Columbia, SC: where to stay, where to eat, and how to spend the few hours you get." crumb={{ href: '/', label: 'Guide to Columbia' }} jsonld={jsonld}>
+<section class="band"><div class="wrap">
+<Notices page="plan" />
+<div class="lede">
+<div><h2>Three days, one plan that works</h2>
+<p>Most families arrive Tuesday, spend Wednesday at Family Day, and celebrate Thursday after graduation. Your soldier's time is short and the rules are strict, so this plan keeps you close to post and saves the river for the end.</p></div>
+<div class="rules"><h3>Rules that shape your week</h3>
+<ul><li>Family Day: your soldier usually gets an on-post pass. You can leave and come back; they can't.</li>
+<li>Graduation day: usually an off-post pass. In uniform, no driving, no alcohol or vaping, within 25 miles.</li>
+<li>Report-back times vary by unit. Your soldier's battalion has the final word.</li></ul></div>
+</div>
+
+<div class="days" role="group" aria-label="Choose a day" id="daytabs" hidden>
+{days.map(d => <button type="button" data-d={d.id} aria-pressed={d.id === 'wed' ? 'true' : 'false'} aria-controls={`day-${d.id}`}>{d.name}<small>{d.sub}</small></button>)}
+</div>
+
+{days.map(d => (
+<section class="day" id={`day-${d.id}`} aria-labelledby={`h-${d.id}`}>
+<h3 id={`h-${d.id}`}>{d.name}: {d.sub}</h3>
+<p class="daynote">{d.note}</p>
+<ol class="stops">
+{d.stops.map(s => (
+<li class="stop"><span class="t">{s.time}</span><div>
+<h4>{s.name}</h4>
+<div class="where">{s.link ? <a href={s.link}>{s.where}</a> : s.where}</div>
+<p>{s.text}</p>
+{s.local && <div class="local">{s.local}</div>}
+{s.tag && <span class="tag">{s.tag}</span>}
+</div></li>
+))}
+</ol>
+</section>
+))}
+
+<h2 style="font-size:clamp(24px,2.8vw,32px);margin:36px 0 14px">The rest of the guide</h2>
+<div class="tiles">
+<a class="tile" href="/fort-jackson/before-you-go/"><h3>Before you go</h3><p>Visitor passes, refundable bookings and the checklist.</p></a>
+<a class="tile" href="/fort-jackson/where-to-stay/"><h3>Where to stay</h3><p>Downtown, affordable and close, or room for everyone.</p></a>
+<a class="tile" href="/fort-jackson/where-to-eat/"><h3>Where to eat</h3><p>Breakfast, the Family Day picnic, and the big Thursday meal.</p></a>
+<a class="tile" href="/fort-jackson/what-youll-need/"><h3>What you'll need</h3><p>Army gear, gifts, pets, shipping and grandparents.</p></a>
+</div>
+</div></section>
+<script>
+  const tabs = document.getElementById('daytabs');
+  if (tabs) {
+    tabs.hidden = false;
+    const show = (id: string) => {
+      tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.d === id)));
+      document.querySelectorAll<HTMLElement>('.day').forEach(s => { s.hidden = s.id !== `day-${id}`; });
+    };
+    tabs.addEventListener('click', e => {
+      const b = (e.target as HTMLElement).closest('button');
+      if (b) show(b.dataset.d!);
+    });
+    show('wed');
+  }
+</script>
+</Base>

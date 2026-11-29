@@ -1,0 +1,18 @@
+[
+  {
+    "id": "december-schedule",
+    "showFrom": "2026-11-01",
+    "showUntil": "2027-01-10",
+    "title": "Graduating in December? Check the day.",
+    "body": "Some December graduations skip Family Day, and graduation can fall on a Tuesday or Wednesday instead of Thursday. Check your soldier's battalion page before you book, and plan around the day you're given, not the usual Wednesday and Thursday.",
+    "pages": ["plan", "before"]
+  },
+  {
+    "id": "block-leave",
+    "showFrom": "2026-11-01",
+    "showUntil": "2027-01-10",
+    "title": "Holiday block leave",
+    "body": "Training pauses for the holidays from mid-December to early January, and many soldiers go home on leave. If your soldier is mid-training, ask their unit what leave looks like before you plan a December trip.",
+    "pages": ["plan", "before"]
+  }
+]

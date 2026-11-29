@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+
+const title = 'Why This Guide Exists | Guide to Columbia';
+const description = 'Guide to Columbia is an independent local guide for families visiting Fort Jackson, written by a Columbia native whose family came here because of the post.';
+const jsonld = { '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Why this guide exists', url: `${site.url}/about/`, dateModified: site.lastUpdated };
+---
+<Base title={title} description={description} heading="Why this guide exists" lede="Four generations of my family have lived next to Fort Jackson. This is the advice I'd give a friend." crumb={{ href: '/fort-jackson/', label: 'Fort Jackson graduation guide' }} jsonld={jsonld}>
+<section class="band"><div class="wrap cols prose">
+<div>
+<h2>A family that came here because of the post</h2>
+<p>My family is in Columbia because of Fort Jackson. My great-grandfather was stationed here in the 1940s and '50s, and the family settled on Kilbourne Road, just outside post. My grandfather served in the 1950s. Years later, my wife and I lived on Fort Jackson Boulevard, a few minutes from the gate.</p>
+<p>I never served. But I grew up next to this post, and I know which places feel like home. Some of them, like Little Pigs Barbecue, have been part of my family's story for generations.</p>
+<p>Every week, thousands of families arrive for one of the biggest days of their lives in a city they don't know. They pick hotels by name, guess at restaurants, and lose hours they don't have. This guide is the advice I'd give a friend.</p>
+<p>— Corey Potter</p>
+</div>
+<div>
+<h2>What this guide is not</h2>
+<p>This is an independent local guide. It is not affiliated with the U.S. Army or Fort Jackson. For official rules, schedules and pass information, always check <a href={site.officialGraduationPage}>Fort Jackson's graduation page</a> and your soldier's battalion.</p>
+<p>No business pays to be listed here. If that ever changes, paid listings will be clearly marked. When a pick comes from a personal connection, we say so.</p>
+<p>We never publish details about individual soldiers or units.</p>
+</div>
+</div></section>
+</Base>

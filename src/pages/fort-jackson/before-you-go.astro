@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro';
+import Notices from '../../components/Notices.astro';
+import checks from '../../data/checklist.json';
+import site from '../../data/site.json';
+
+const title = 'Before You Go: Fort Jackson Graduation Checklist | Guide to Columbia';
+const description = 'Visitor passes, refundable bookings, IDs and everything else to handle before Fort Jackson Family Day and Basic Training graduation.';
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  name: 'Get ready for Fort Jackson graduation week',
+  description,
+  dateModified: site.lastUpdated,
+  step: checks.map((c, i) => ({ '@type': 'HowToStep', position: i + 1, name: c.title, text: c.text })),
+};
+---
+<Base title={title} description={description} heading="Before you go" lede="Handle these before you leave home, and graduation week runs itself." crumb={{ href: '/fort-jackson/', label: 'Fort Jackson graduation guide' }} jsonld={jsonld}>
+<section class="band"><div class="wrap">
+<Notices page="before" />
+<div class="lede"><div><h2>Your checklist</h2><p>Tick these off as you go. Your progress stays in this browser only.</p></div>
+<div class="rules"><h3>The one that trips people up</h3><p>Since August 1, 2026, every visitor 18 and older needs a visitor pass, including on Family Day and Graduation. Apply at <a href={site.visitorPassSite}>pass.aie.army.mil</a> and choose "Visitor Pass," not "Special Event Pass."</p></div></div>
+<ul class="check" id="check">
+{checks.map((c, i) => (
+<li><label for={`c${i}`}><input type="checkbox" id={`c${i}`} data-i={i}><div><b>{c.title}</b><span>{c.text}</span></div></label></li>
+))}
+</ul>
+<p class="meta">Rules change. Always confirm with <a href={site.officialGraduationPage}>Fort Jackson's graduation page</a> and your soldier's battalion.</p>
+</div></section>
+<script>
+  const KEY = 'fj-check';
+  let done: Record<string, boolean> = {};
+  try { done = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
+  const list = document.getElementById('check')!;
+  list.querySelectorAll<HTMLInputElement>('input[data-i]').forEach(i => { i.checked = !!done[i.dataset.i!]; });
+  list.addEventListener('change', e => {
+    const t = e.target as HTMLInputElement;
+    if (t.dataset.i === undefined) return;
+    done[t.dataset.i] = t.checked;
+    try { localStorage.setItem(KEY, JSON.stringify(done)); } catch {}
+  });
+</script>
+</Base>
